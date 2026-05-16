@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI for Dummies (Local Business Edition) - Get More Customers on Autopilot</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        .hero .subtitle {
+            font-size: 1.5rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+        .hero .price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .hero .guarantee {
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+        .cta-button {
+            display: inline-block;
+            background: #22c55e;
+            color: white;
+            padding: 20px 50px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 30px;
+            transition: transform 0.2s;
+            box-shadow: 0 4px 15px rgba(34, 197, 94, 0.4);
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+        }
+        .section {
+            padding: 60px 0;
+        }
+        .section-gray {
+            background: #f8f9fa;
+        }
+        h2 {
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            color: #1a1a1a;
+        }
+        h3 {
+            font-size: 1.5rem;
+            margin: 30px 0 15px;
+            color: #333;
+        }
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+        .highlight-box {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .objection-box {
+            background: #e0f2fe;
+            border-left: 4px solid #0ea5e9;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .objection-box strong {
+            color: #0369a1;
+            display: block;
+            margin-bottom: 10px;
+        }
+        .testimonial {
+            background: white;
+            border: 2px solid #e5e7eb;
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 12px;
+            font-style: italic;
+        }
+        .testimonial-author {
+            font-style: normal;
+            font-weight: bold;
+            margin-top: 15px;
+            color: #666;
+        }
+        .what-you-get {
+            background: #ecfdf5;
+            padding: 40px;
+            border-radius: 12px;
+            margin: 30px 0;
+        }
+        .what-you-get ul {
+            list-style: none;
+            padding: 0;
+        }
+        .what-you-get li {
+            padding: 15px 0;
+            padding-left: 35px;
+            position: relative;
+            font-size: 1.1rem;
+        }
+        .what-you-get li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #22c55e;
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+        .bump-offer {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border: 3px solid #f59e0b;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .bump-offer h3 {
+            color: #92400e;
+            margin-top: 0;
+        }
+        .bump-offer .price {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #b45309;
+        }
+        .urgency {
+            background: #fef2f2;
+            border: 2px solid #ef4444;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .urgency h3 {
+            color: #dc2626;
+            margin-top: 0;
+        }
+        .footer-cta {
+            background: #1a1a1a;
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .footer-cta h2 {
+            color: white;
+        }
+        .guarantee-box {
+            background: white;
+            color: #333;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 30px 0;
+            text-align: center;
+        }
+        .guarantee-box h3 {
+            color: #22c55e;
+            margin-top: 0;
+        }
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero .subtitle {
+                font-size: 1.2rem;
+            }
+            .cta-button {
+                font-size: 1.2rem;
+                padding: 15px 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="container">
+        <h1>AI for Dummies<br>(Local Business Edition)</h1>
+        <p class="subtitle">The Simple, Step-by-Step Guide to Using AI to Get More Customers and Scale Your Revenue—Without Hiring a Tech Team</p>
+        <p class="price">Only $27</p>
+        <p class="guarantee">✓ 7-Day Money-Back Guarantee ✓ Instant Download</p>
+        <a href="#order" class="cta-button">Get Instant Access →</a>
+    </div>
+</section>
+
+<!-- THE PROBLEM -->
+<section class="section">
+    <div class="container">
+        <h2>You're Working Harder Than Ever, But Your Business Isn't Growing...</h2>
+        
+        <p>Every morning, you wake up knowing you need more customers. But the old ways aren't working like they used to:</p>
+        
+        <ul style="margin: 20px 0; padding-left: 30px; font-size: 1.1rem;">
+            <li style="margin-bottom: 15px;">Word-of-mouth has dried up</li>
+            <li style="margin-bottom: 15px;">Your competitors are showing up everywhere online</li>
+            <li style="margin-bottom: 15px;">You're spending hours on social media with nothing to show for it</li>
+            <li style="margin-bottom: 15px;">Bad reviews are sitting unanswered while potential customers choose someone else</li>
+            <li style="margin-bottom: 15px;">You know you should be "doing AI" but you have no idea where to start</li>
+        </ul>
+        
+        <div class="highlight-box">
+            <p><strong>Here's the truth:</strong> While you're manually posting on Facebook and hoping the phone rings, your competitors are using AI to automate their marketing, respond to reviews instantly, and attract customers 24/7—even while they sleep.</p>
+        </div>
+        
+        <p>The gap between businesses using AI and those that aren't is growing every single day. And right now, you're on the wrong side of that gap.</p>
+    </div>
+</section>
+
+<!-- THE SOLUTION -->
+<section class="section section-gray">
+    <div class="container">
+        <h2>What If You Could Put Your Customer Acquisition on Autopilot?</h2>
+        
+        <p><strong>AI for Dummies (Local Business Edition)</strong> is the first guide written specifically for local business owners who want to leverage AI to get more customers—without needing a computer science degree or hiring expensive consultants.</p>
+        
+        <p>This isn't theory. This isn't hype. This is a practical, step-by-step playbook that shows you exactly how to use AI tools to:</p>
+        
+        <div class="what-you-get">
+            <ul>
+                <li><strong>Create 30 days of social media content in 30 minutes</strong>—posts that actually sound like you, not a robot</li>
+                <li><strong>Respond to every review automatically</strong>—turning angry customers into raving fans while you focus on your business</li>
+                <li><strong>Generate leads while you sleep</strong>—AI chatbots that qualify prospects and book appointments 24/7</li>
+                <li><strong>Write emails, ads, and promotions in minutes</strong>—not hours</li>
+                <li><strong>Track your reputation across the web</strong>—know immediately when someone mentions your business</li>
+                <li><strong>Make data-driven decisions</strong>—stop guessing what works and know for sure</li>
+            </ul>
+        </div>
+        
+        <h3>The 37-Minute Setup: From Zero to AI-Powered</h3>
+        
+        <p>Inside this guide, I break down exactly how to get your first AI systems running in just 37 minutes:</p>
+        
+        <ul style="margin: 20px 0; padding-left: 30px; font-size: 1.1rem;">
+            <li style="margin-bottom: 10px;"><strong>Minutes 0-5:</strong> Choose your first AI tool (I give you the exact recommendations)</li>
+            <li style="margin-bottom: 10px;"><strong>Minutes 5-15:</strong> Set up your AI content creation system</li>
+            <li style="margin-bottom: 10px;"><strong>Minutes 15-25:</strong> Configure automated review responses</li>
+            <li style="margin-bottom: 10px;"><strong>Minutes 25-30:</strong> Connect your lead capture system</li>
+            <li style="margin-bottom: 10px;"><strong>Minutes 30-37:</strong> Deploy and test everything</li>
+        </ul>
+        
+        <p>By minute 38, you'll have AI working for your business. Not someday. Not after weeks of learning. <strong>Today.</strong></p>
+    </div>
+</section>
+
+<!-- WHO THIS IS FOR -->
+<section class="section">
+    <div class="container">
+        <h2>This Is For You If...</h2>
+        
+        <ul style="margin: 20px 0; padding-left: 30px; font-size: 1.1rem;">
+            <li style="margin-bottom: 15px;">You own a local business (HVAC, plumbing, roofing, landscaping, dental, chiropractic, auto repair, restaurant—any local service)</li>
+            <li style="margin-bottom: 15px;">You're tired of working IN your business instead of ON it</li>
+            <li style="margin-bottom: 15px;">You know AI is important but feel overwhelmed by all the tech talk</li>
+            <li style="margin-bottom: 15px;">You want more customers without spending thousands on ads or agencies</li>
+            <li style="margin-bottom: 15px;">You're ready to work smarter, not harder</li>
+        </ul>
+        
+        <div class="highlight-box">
+            <p><strong>This is NOT for you if:</strong> You're looking for a magic button that requires zero effort. AI is a tool, not a miracle. You'll still need to implement what you learn. But I'll show you exactly how to do it, step by step, in plain English.</p>
+        </div>
+    </div>
+</section>
+
+<!-- OBJECTIONS -->
+<section class="section section-gray">
+    <div class="container">
+        <h2>"But What About..." (Let Me Address Your Concerns)</h2>
+        
+        <div class="objection-box">
+            <strong>"I don't have time to learn AI"</strong>
+            <p>This guide is specifically written for busy business owners. Each chapter is designed to be consumed in 10-15 minutes. You can read it during your lunch break and implement one strategy per day. Most business owners see results from the very first tactic.</p>
+        </div>
+        
+        <div class="objection-box">
+            <strong>"I'm not technical"</strong>
+            <p>Perfect. Neither am I, and I built a 7-figure business using these exact tools. This guide assumes zero technical knowledge. I explain everything like you're my uncle who still uses a flip phone. If you can use Facebook, you can use these AI tools.</p>
+        </div>
+        
+        <div class="objection-box">
+            <strong>"AI is overhyped"</strong>
+            <p>You're right—most AI tools ARE overhyped. That's why this guide cuts through the noise and focuses ONLY on the 5-7 tools that actually work for local businesses. No fluff. No "cool features" that don't make you money. Just proven systems that get customers.</p>
+        </div>
+        
+        <div class="objection-box">
+            <strong>"I've bought courses before and never finished them"</strong>
+            <p>This isn't a 40-hour course you'll abandon. It's a concise, actionable guide you can read in one sitting. Most business owners finish it in 90 minutes and have their first AI system running the same day. Plus, you get lifetime access—read it, implement, then come back when you're ready for the next level.</p>
+        </div>
+        
+        <div class="objection-box">
+            <strong>"What if my competitors are already using AI?"</strong>
+            <p>Here's the good news: 95% of local businesses are NOT using AI effectively. Most are still doing things the old way. By implementing even ONE strategy from this guide, you'll leapfrog 90% of your competition. The window is closing, but it's not closed yet.</p>
+        </div>
+        
+        <div class="objection-box">
+            <strong>"Will this work for my specific industry?"</strong>
+            <p>The strategies in this guide work for ANY local business that serves customers. I've included specific examples for HVAC, plumbing, roofing, dental, chiropractic, restaurants, auto repair, landscaping, and more. The principles are universal—the tactics are adaptable.</p>
+        </div>
+        
+        <div class="objection-box">
+            <strong>"What if I need help implementing this?"</strong>
+            <p>The guide includes my personal email for questions. Plus, if you grab the workshop bump offer, you'll get live walkthroughs where I show you exactly how to set everything up. You're not alone in this.</p>
+        </div>
+        
+        <div class="objection-box">
+            <strong>"Isn't AI expensive?"</strong>
+            <p>Most of the tools I recommend have free tiers or cost less than $20/month. Compare that to hiring a marketing agency ($2,000+/month) or a social media manager ($1,500+/month). AI pays for itself with your first new customer.</p>
+        </div>
+        
+        <div class="objection-box">
+            <strong>"What if it doesn't work for my business?"</strong>
+            <p>That's what the 7-day guarantee is for. Try it. Implement one strategy. If you don't see results, email me for a full refund. No questions asked. I'll even let you keep the book.</p>
+        </div>
+        
+        <div class="objection-box">
+            <strong>"I don't have an audience or email list"</strong>
+            <p>You don't need one. The strategies in this guide are designed to attract NEW customers—people who don't know you yet. We'll use AI to find them, engage them, and convert them. Start from zero? Perfect. This is how you build from nothing.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FUTURE VISUALIZATION -->
+<section class="section">
+    <div class="container">
+        <h2>Imagine This...</h2>
+        
+        <h3>Scene 1: Tuesday Morning, 8:47 AM</h3>
+        <p>You're having coffee and checking your phone. Instead of zero notifications, you see:</p>
+        <ul style="margin: 20px 0; padding-left: 30px; font-size: 1.1rem;">
+            <li style="margin-bottom: 10px;">3 new leads from your AI chatbot overnight</li>
+            <li style="margin-bottom: 10px;">5 positive reviews automatically responded to</li>
+            <li style="margin-bottom: 10px;">Your AI-scheduled social posts already have 47 engagements</li>
+            <li style="margin-bottom: 10px;">An appointment booked while you were sleeping</li>
+        </ul>
+        <p>You smile, finish your coffee, and head to work knowing your marketing is handled.</p>
+        
+        <h3>Scene 2: Friday Afternoon</h3>
+        <p>Your competitor—who's been in business 10 years longer than you—calls to ask how you're "everywhere" all of a sudden. Your secret? While they've been manually posting and hoping, you've built an AI-powered customer acquisition machine that runs 24/7.</p>
+        
+        <h3>Scene 3: 30 Days From Now</h3>
+        <p>You look at your numbers and realize you've added 12 new customers without working a single extra hour. Your revenue is up. Your stress is down. And you finally have time to focus on the parts of your business you actually enjoy.</p>
+        
+        <div class="highlight-box">
+            <p><strong>This isn't a fantasy.</strong> This is what's happening right now for business owners who've implemented the strategies in this guide. The only question is: Will you be one of them?</p>
+        </div>
+    </div>
+</section>
+
+<!-- WHAT YOU GET -->
+<section class="section section-gray">
+    <div class="container">
+        <h2>Here's Exactly What You Get</h2>
+        
+        <div class="what-you-get">
+            <h3 style="margin-top: 0;">AI for Dummies (Local Business Edition) Digital Book</h3>
+            <ul>
+                <li>The complete 90-minute read that transforms how you approach marketing</li>
+                <li>Step-by-step setup instructions for every tool (with screenshots)</li>
+                <li>The "37-Minute Setup" quick-start guide</li>
+                <li>Industry-specific examples for 10+ local business types</li>
+                <li>My personal tool recommendations (the exact ones I use)</li>
+                <li>Prompt templates you can copy and paste</li>
+                <li>Automation workflows that run while you sleep</li>
+                <li>Lifetime updates (as AI evolves, so does this guide)</li>
+            </ul>
+        </div>
+        
+        <div class="bump-offer">
+            <h3>🚀 SPECIAL WORKSHOP BUMP OFFER</h3>
+            <p style="font-size: 1.2rem; margin: 15px 0;">Add the Live Workshop for Just <span class="price">$47</span></p>
+            <p>Join me for a 3-hour live workshop where I'll:</p>
+            <ul style="text-align: left; display: inline-block; margin: 15px 0;">
+                <li>Walk through the entire book with real-world examples</li>
+                <li>Show you my screen as I set up each AI tool</li>
+                <li>Answer your specific questions about your business</li>
+                <li>Give you the exact prompts and templates I use</li>
+                <li>Record everything so you can watch again later</li>
+            </ul>
+            <p style="margin-top: 15px; font-weight: bold;">⚡ Only Available on This Page</p>
+        </div>
+    </div>
+</section>
+
+<!-- URGENCY -->
+<section class="section">
+    <div class="container">
+        <div class="urgency">
+            <h3>⏰ Why You Need to Act Now</h3>
+            <p style="font-size: 1.2rem;">Every day you wait, your competitors get further ahead. The businesses that adopt AI now will dominate their markets in 12 months. The ones that wait will be playing catch-up—if they survive at all.</p>
+            <p style="font-size: 1.2rem; margin-top: 15px;">This isn't hype. This is the biggest shift in business since the internet. And right now, you have a choice: Be an early adopter or be left behind.</p>
+            <p style="font-size: 1.2rem; margin-top: 15px; font-weight: bold;">The price will increase to $47 soon. Lock in the $27 founder pricing now.</p>
+        </div>
+    </div>
+</section>
+
+<!-- GUARANTEE -->
+<section class="section section-gray">
+    <div class="container">
+        <div class="guarantee-box">
+            <h3>🛡️ 7-Day "Try It and See" Money-Back Guarantee</h3>
+            <p style="font-size: 1.2rem;">Get the book. Read it. Implement ONE strategy. If you don't see results in 7 days, email me for a full refund. No questions. No hassle. I'll even let you keep the book.</p>
+            <p style="margin-top: 15px; font-weight: bold;">I'm taking all the risk because I know this works.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="footer-cta" id="order">
+    <div class="container">
+        <h2>Get AI for Dummies (Local Business Edition) Now</h2>
+        <p style="font-size: 1.3rem; margin-bottom: 10px;">Instant Download • 7-Day Guarantee • Lifetime Updates</p>
+        <p style="font-size: 2.5rem; font-weight: bold; margin: 20px 0;">Only $27</p>
+        <a href="#" class="cta-button" style="background: #22c55e; margin-top: 20px;">Get Instant Access →</a>
+        
+        <div style="margin-top: 40px; padding: 30px; background: rgba(255,255,255,0.1); border-radius: 12px;">
+            <h3 style="color: #fbbf24; margin-top: 0;">⚡ Add the Workshop for $47 More</h3>
+            <p>3-hour live training + recordings + Q&A</p>
+            <p style="font-size: 0.9rem; opacity: 0.8; margin-top: 10px;">(Select on the next page)</p>
+        </div>
+        
+        <p style="margin-top: 30px; font-size: 0.9rem; opacity: 0.7;">Secure checkout • Instant delivery • Start in the next 5 minutes</p>
+    </div>
+</section>
+
+</body>
+</html>
